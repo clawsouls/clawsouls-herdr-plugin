@@ -1,0 +1,30 @@
+id = "clawsouls"
+name = "ClawSouls"
+version = "0.1.0"
+min_herdr_version = "0.8.0"
+description = "Agent identity for your panes: persona badge, SoulScan safety check, and soul management (Soul Spec)"
+platforms = ["macos", "linux"]
+
+[[panes]]
+id = "persona"
+title = "Who is this agent?"
+placement = "popup"
+width = "72%"
+height = 24
+command = ["bash", "bin/persona.sh"]
+
+[[panes]]
+id = "soulscan"
+title = "SoulScan safety check"
+placement = "popup"
+width = "80%"
+height = 28
+command = ["bash", "bin/soulscan.sh"]
+
+[[panes]]
+id = "souls"
+title = "Installed souls"
+placement = "popup"
+width = "72%"
+height = 24
+command = ["bash", "bin/souls.sh"]
